@@ -1,0 +1,9 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(200, 300)" margins="(20,25,20,20)">
+  <definition>
+    poset={0: [1,4], 1: [2], 2: [3], 3: [4], 4:[]}
+  </definition>
+  <poset covers="poset" node-size="12" labeled="yes"
+         show-coordinates="yes"
+         move-intersections="yes"/>
+</diagram>

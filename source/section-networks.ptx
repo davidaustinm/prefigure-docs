@@ -722,6 +722,70 @@
       </program>
     </listing>
 
+    <p>
+      There are two additional attributes in the <tag>poset</tag>
+      element that may be helpful:  <attr>move-intersections</attr>
+      and <attr>show-coordinates</attr>.  It sometimes happens that
+      the automatic positioning of nodes results in a node placed in
+      the interior of an edge.  The attribute
+      <attr>move-intersections="yes"</attr>, which is the default,
+      attempts to move the nodes to avoid this behavior.  We mention
+      here because there may be situations where the positioning of
+      nodes could be improved by explicitly authoring their position.
+      In this case, it could be useful to turn off the repositioning,
+      by setting the value of the attribute to <attr>"no"</attr>,
+      to see exactly where the issues appear.
+    </p>
+
+    <p>
+      Second, the attribute <attr>show-coordinates="yes"</attr> will
+      include a <tag>grid-axes</tag> inside the <tag>poset</tag>.
+      While this may not be desirable in the final version, it could
+      be helpful for authors wishing to reposition some of the nodes
+      by explicitly giving their coordinates.
+    </p>
+
+    <sidebyside widths="40% 40%">
+      <figure xml:id="diagram-vertical-poset-1">
+        <caption>
+          A <tag>poset</tag> with some nodes positioned in the
+          interior of an edge.  The attribute
+          <attr>move-intersections="no"</attr> is not the default.
+        </caption>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="vertical-poset-1">
+            <xi:include href="prefigure/vertical_poset_1.xml"/>
+          </prefigure>
+        </image>
+      </figure>
+
+      <figure xml:id="diagram-vertical-poset-2">
+        <caption>
+          The same <tag>poset</tag> with the nodes automatically
+          repositioned, which is the default behavior.  We also
+          display the coordinate system with
+          <attr>show-coordinates="yes"</attr>, which is not the
+          default.
+        </caption>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="vertical-poset-2">
+            <xi:include href="prefigure/vertical_poset_2.xml"/>
+          </prefigure>
+        </image>
+      </figure>
+    </sidebyside>
+
+    <listing xml:id="listing-vertical-poset-2">
+      <caption>The PreFigure source for the diagram in
+      <xref ref="diagram-vertical-poset-2"/>.
+      </caption>
+      <program line-numbers="no">
+	<code><xi:include href="prefigure/vertical_poset_2.xml" parse="text"/></code>
+      </program>
+    </listing>
+
   </subsection>
 
 </section>
