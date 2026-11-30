@@ -54,6 +54,34 @@
         margin-top: 0;
         margin-bottom: 0;
       }
+      /* Tribute box: centered, bordered, full width on small screens */
+      .tribute {
+        box-sizing: border-box;
+        max-width: 70%;
+        margin: 20px auto;
+        padding: 0 20px;
+        border: 2px solid;
+        border-radius: 6px;
+        background: #fff;
+      }
+      .tribute h2 {
+        text-align: center;
+        margin: 20px 0 16px;
+      }
+      .tribute p {
+        margin-bottom: 1em;
+      }
+      .tribute .signature {
+        text-align: right;
+        font-style: italic;
+      }
+      @media all and (max-width: 600px) {
+        .tribute {
+          max-width: none;
+          margin: 20px 10px;
+          padding: 0 12px;
+        }
+      }
     </style>
   </head>
 
@@ -87,6 +115,34 @@
           </div>
         </div>
       </header>
+
+      <section id="alexei" class="tribute" aria-labelledby="alexei-heading">
+        <h2 id="alexei-heading">Remembering Alexei Kolesnikov</h2>
+
+        <p>
+          With profound sadness, I share news of the recent and sudden
+          passing of Alexei Kolesnikov.  Alexei played a crucial and
+          ongoing role with PreFigure.  Alexei co-organized a
+          summer workshop in 2022 at the National Federation of the
+          Blind, which marked the beginning of PreFigure.  Together we
+          later refined the embossing of tactile diagrams; I sent him
+          many drafts of such diagrams, and he promptly embossed
+          them and reported the results and suggestions back to me.
+          He also made contributions to the PreFigure codebase.
+        </p>
+
+        <p>
+          In addition to his deep understanding of and commitment to
+          accessibility, his organizational abilities and strategic
+          thinking, and his passion for helping others, I will miss
+          his friendship.  Last year, Towson University published this
+          <a href="https://www.towson.edu/news/articles/2025/kolesnikov-modeling-connection.html">profile of Alexei</a>, which conveys some of his many gifts.
+        </p>
+
+        <p class="signature">
+          &mdash; David Austin
+        </p>
+      </section>
 
       <main id="main-content">
         <div class="section" id="diagrams" style="padding-top:20px">
