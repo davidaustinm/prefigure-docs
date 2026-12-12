@@ -7,5 +7,11 @@
           stroke="blue" thickness="4"/>
     <line endpoints="((1,3),(9,1))" decorations=")" arrows="2"
           stroke="red" additional-arrows="0.5"/>
+    <definition>P=(6,4)</definition>
+    <definition>Q=(8,4)</definition>
+    <line endpoints="(P,Q)" stroke="red" thickness="3"
+          extent="(-1,1.5)"/>
+    <point p="P" alignment="s"><m>P</m></point>
+    <point p="Q" alignment="s"><m>Q</m></point>
   </coordinates>
 </diagram>

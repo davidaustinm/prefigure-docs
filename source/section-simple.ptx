@@ -116,6 +116,21 @@
       drawn at both endpoints.
       </p>
       </li>
+
+      <li><title>extent</title>
+      <p>We sometimes want to define a line in terms of its endpoints,
+      but also extend (or contract) the line segment.  If we define a
+      line through its endpoints <attr>endpoints="(P,Q)"</attr>, then
+      points on the line can be parametrized by
+      <md>
+        f(t) = tQ + (1-t)P
+      </md>.
+      In this description, <m>f(0)=P</m> and <m>f(1)=Q</m>.
+      If we include the attribute <attr>extent="(t1,t2)"</attr>,
+      then the endpoints of the line segment are now <m>f(t_1</m> and
+      <m>f(t_2)</m>.</p>
+      </li>
+
       <li><title>decorations</title>
       <p>We can place decorations on the ends of a line segment using
       the <attr>decorations</attr> attribute, the value of which is a
@@ -497,7 +512,7 @@
 
   </subsection>
 
-  <subsection>
+  <subsection xml:id="subsec-triangles">
     <title>Triangles</title>
 
     <p>For convenience, PreFigure offers a <tag>triangle</tag> as

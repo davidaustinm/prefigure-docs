@@ -1,0 +1,535 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-geometry" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Euclidean geometry</title>
+
+  <introduction>
+    <p>
+      <prefigure/> supports the authoring of Euclidean geometry
+      diagrams.  Because there are already <tag>line</tag> and
+      <tag>circle</tag> elements, the new features described here are
+      functions that return common geometrical constructions, such as
+      the line through a point parallel to a given line, perpendicular
+      bisectors, and circumcenters of triangles.
+    </p>
+  </introduction>
+
+  <subsection>
+    <title>An introductory example</title>
+
+    <p>
+      The illustration in <xref ref="diagram-geom-alt-int"/>
+      demonstrates a number of <prefigure/> features.
+    </p>
+
+    <figure xml:id="diagram-geom-alt-int">
+      <caption>Alternate interior angles from the source in
+      <xref ref="listing-geom-alt-int"/></caption>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-alt-int">
+          <xi:include href="prefigure/geom-alt-int.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-alt-int">
+      <program>
+        <code><xi:include href="prefigure/geom-alt-int.xml" parse="text"/></code>
+      </program>
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-alt-int"/>.
+      </caption> 
+    </listing>
+
+    <p>
+      As we will explain shortly, geometrical objects are represented
+      in ways that facilitate their use in a <prefigure/> graphical
+      element.  For instance, a point is represented as an ordered
+      pair, such as <c>P1=(1,2)</c> so that it can be used as the
+      attribute value <attr>p="P1"</attr> inside a <tag>point</tag>
+      element.  In the same way, a line is a pair of points
+      <c>L1=(P1,P2)</c> so that we can use this representation as the
+      <attr>endpoints</attr> attribute inside a <tag>line</tag>
+      element.
+    </p>
+
+    <p>
+      There is a set of functions, which will be explained soon, that
+      perform common geometric constructions.  In <xref
+      ref="listing-geom-alt-int"/>, notice the use of
+      <c>parallel_through((4,6),L1)</c>, which gives us the line (as
+      a pair of points) through <m>(4,6)</m> and parallel to
+      <m>L_1</m>.
+    </p>
+
+    <p>
+      Finally, there is a function <c>line_line(L1,M)</c> that returns
+      the intersection point of the two lines.
+    </p>
+
+  </subsection>
+
+  <subsection>
+    <title>Representing geometric objects</title>
+
+    <p>
+      There are some common geometric objects, such as points, lines,
+      and so forth, that may be used in geometric constructions.  Here
+      is how to represent these objects.
+    </p>
+
+    <p>
+      <dl>
+        <li>
+          <title>Points</title>
+          <p>A point is an ordered pair: <c>P=(1,2)</c>.</p>
+        </li>
+        <li>
+          <title>Lines</title>
+          <p>A line is a pair of points: <c>L=((1,2),(3,4))</c></p>
+        </li>
+        <li>
+          <title>Circles</title>
+          <p>A circle is a pair consisting of its center and
+          radius: <c>C=((0,0),1)</c>.</p>
+        </li>
+        <li>
+          <title>Triangles</title>
+          <p>A triangle is a triplet of points:
+          <c>T=(P,Q,R)</c>.  Some geometric functions assume that the
+          points are ordered.  For instance, the function
+          <c>median(T)</c> will return the median from the point
+          <m>P</m> to the opposite side of the triangle <m>QR</m>.</p>
+
+          <p>Because the order of the vertices can be important, the
+          <c>roll</c> function can be useful for permuting the
+          vertices.  For instance, if <c>T=(P,Q,R)</c>, then
+          <c>roll(T)</c> will be <c>(R,P,Q)</c>.</p>
+        </li>
+      </dl>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Intersections</title>
+
+    <p>
+      There is a set of functions that provide the intersection points
+      between geometric objects.
+
+      <dl>
+        <li>
+          <title>Lines</title>
+          <p>The function <c>line_line(L1,L2)</c> returns the
+          intersection point of the two lines.  It assumes that the
+          lines are infinite in extent rather than line segments.
+          </p>
+        </li>
+        <li>
+          <title>Lines and circles</title>
+          <p>The function <c>line_circle(L,C)</c> returns a pair of
+          points representing the intersection points of the line and
+          circle.  If the line is tangent to the circle, then the
+          point of tangency is returned twice; that is,
+          <c>line_line(L,C)</c> will give <c>(P,P)</c> where <c>P</c>
+          is the point of tangency.
+          </p>
+        </li>
+        <li>
+          <title>Circles and circles</title>
+          <p>The function <c>circle_circle(C1,C2)</c> returns a pair
+          of points representing the intersection points of the
+          circles.  Once again, a point of tangency will be returned
+          twice.  
+          </p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      The use of the <c>circle_circle</c> function is demonstrated in
+      <xref ref="diagram-geom-Euclid-I"/>.  Notice also the function
+      <c>distance</c>, which gives the distance between two points.
+    </p>
+    
+    <figure xml:id="diagram-geom-Euclid-I">
+      <caption>The first proposition of Euclid's <em>The Elements</em>
+      with source in <xref ref="listing-geom-Euclid-I"/>.</caption>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-Euclid-I">
+          <xi:include href="prefigure/geom-Euclid-I.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-Euclid-I">
+      <program>
+        <code><xi:include href="prefigure/geom-Euclid-I.xml" parse="text"/></code>
+      </program>
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-Euclid-I"/>.
+      </caption> 
+    </listing>
+
+  </subsection>
+
+  <subsection>
+    <title>Geometric functions</title>
+
+    <p>
+      Here are some generally useful functions:
+      <dl>
+        <li>
+          <title><c>distance</c></title>
+          <p><c>distance(P,Q)</c> gives the distance between points
+          while <c>distance(P,L)</c> gives the distance from a point
+          to a line.</p>
+        </li>
+
+        <li>
+          <title><c>midpoint</c></title>
+          <p><c>midpoint(P,Q)</c> gives the midpoint of the line
+          segement defined by <m>P</m> and <m>Q</m>.
+          </p>
+        </li>
+
+        <li>
+          <title><c>rotate</c></title>
+          <p><c>rotate(v,theta)</c> rotates a vector <c>v</c> through
+          an angle <m>\theta</m> expressed in radians.  For instance,
+          a normal vector to a line <c>L=(P,Q)</c> could be found with
+          <c>n=rotate(Q-P,pi/2)</c>.
+          </p>
+        </li>
+
+        <li>
+          <title><c>roll</c></title>
+          <p><c>roll((P,Q,R))</c> performs a cyclic permutation of the
+          objects giving us <c>(R,P,Q)</c>.</p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      There are some general geometric contructions with points and
+      lines.
+      <dl>
+        <li>
+          <title><c>perp_through</c></title>
+          <p>The function <c>perp_through(P,L)</c> returns the line
+          through <c>P</c> that is perpendicular to <c>L</c>.  The
+          endpoints of <c>L</c> are the point <c>P</c> and a point
+          on <c>L</c>.  This function is available with different sets
+          of arguments:
+          <ul>
+            <li><p><c>perp_through(P,L)</c></p></li>
+            <li>
+              <p>
+                <c>perp_through(P,Q,R)</c> gives the line through
+                <c>P</c> perpendicular to the line segment <c>QR</c>.
+              </p>
+            </li>
+            <li>
+              <p>
+                <c>perp_through(T)</c> is similar to the previous
+                function when <c>T=(P,Q,R)</c>.
+              </p>
+            </li>
+          </ul>
+          </p>
+        </li>
+        <li>
+          <title><c>parallel_through</c></title>
+          <p>The function <c>parallel_through(P,L)</c> returns the line
+          through <c>P</c> that is parallel to <c>L</c>.  Similar to
+          <c>perp_through</c>, this function can be accessed as
+          <ul>
+            <li><p><c>parallel_through(P,L)</c></p></li>
+            <li>
+              <p>
+                <c>parallel_through(P,Q,R)</c> gives the line through
+                <c>P</c> parallel to the line segment <c>QR</c>.
+              </p>
+            </li>
+            <li>
+              <p>
+                <c>parallel_through(T)</c> is similar to the previous
+                function when <c>T=(P,Q,R)</c>.
+              </p>
+            </li>
+          </ul>
+          </p>
+        </li>
+        <li>
+          <title><c>perp_bisector</c></title>
+          <p>The function <c>perp_bisector(P,Q)</c> returns the
+          perpendicular bisector to the line segment <c>PQ</c>.  One
+          could also say <c>perp_bisector(L)</c> where <c>L=(P,Q)</c>.
+          </p>
+          <p>The endpoints of the perpendicular bisector are one unit
+          (in the current coordinate system) from the line segment.
+          The <attr>extent</attr> attribute of a <tag>line</tag> can
+          be used to modify this behavior, as demonstrated in
+          <xref ref="diagram-perp-bisector"/>.
+          </p>
+
+          <figure xml:id="diagram-perp-bisector">
+            <caption>Two perpendicular bisectors, one drawn using the
+            <attr>extent</attr> attribute.</caption>
+            <image width="70%">
+              <prefigure xmlns="https://prefigure.org"
+                         label="prefigure-perp-bisector">
+                <xi:include href="prefigure/geom-perp-bisector.xml"/>
+              </prefigure>
+            </image>
+          </figure>
+
+          <listing xml:id="listing-geom-perp-bisector">
+            <program>
+              <code><xi:include href="prefigure/geom-perp-bisector.xml" parse="text"/></code>
+            </program>
+            <caption>The PreFigure source for
+            <xref ref="diagram-perp-bisector"/>.
+            </caption> 
+          </listing>
+          
+        </li>
+      </dl>
+    </p>
+    
+  </subsection>
+
+  <subsection>
+    <title>Triangles</title>
+
+    <p>
+      Remember that there is a <tag>triangle</tag> element that allows
+      for a variety of decorations.  This element is described in
+      <xref ref="subsec-triangles"/>.  In addition, there is a set of
+      functions that facilitate common constructions on triangles.
+      Remember also that a triangle can be represented as an ordered
+      triplet of points, such <c>T=(P,Q,R)</c>.  The following
+      functions may be written as <c>f(T)</c> or <c>f(P,Q,R)</c>.
+    </p>
+
+    <p>
+      These functions give lines:
+      <dl>
+        <li>
+          <title><c>median</c></title>
+          <p><c>median(P,Q,R)</c> gives the line from <c>P</c> to the
+          midpoint of <c>QR</c>.</p>
+        </li>
+        <li>
+          <title><c>altitude</c></title>
+          <p><c>altitude(P,Q,R)</c> gives the line through <c>P</c>
+          perpendicular to <c>QR</c>.</p>
+        </li>
+        <li>
+          <title><c>angle_bisector</c></title>
+          <p><c>angle_bisector(P,Q,R)</c> gives the angle bisector of
+          <m>\angle QPR</m>.</p>
+        </li>
+        <li>
+          <title><c>angle_n_bisect</c></title>
+          <p><c>angle_n_sect(P,Q,R,n)</c> gives the <m>n-1</m>
+          <m>n</m>-sectors of
+          <m>\angle QPR</m>.</p>
+        </li>
+        <li>
+          <title><c>ex_angle_bisector</c></title>
+          <p><c>ex_angle_bisector(P,Q,R)</c> gives the angle bisector
+          of the angle exterior to
+          <m>\angle QPR</m>.</p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      These functions produce points from a triangle:
+      <dl>
+        <li>
+          <title><c>centroid</c></title>
+          <p><c>centroid(T)</c> gives the centroid of <c>T</c>.</p>
+        </li>
+        <li>
+          <title><c>circumcenter</c></title>
+          <p><c>circumcenter(T)</c> gives the circumcenter of
+          <c>T</c>.</p>
+        </li>
+        <li>
+          <title><c>orthocenter</c></title>
+          <p><c>orthocenter(T)</c> gives the orthocenter of
+          <c>T</c>.</p>
+        </li>
+        <li>
+          <title><c>incenter</c></title>
+          <p><c>incenter(T)</c> gives the incenter of <c>T</c>.</p>
+        </li>
+        <li>
+          <title><c>excenter</c></title>
+          <p><c>excenter(T)</c> gives the excenter of
+          <c>T=(P,Q,R)</c>, namely the center of the circle exterior
+          to the triangle that is tangent of <c>QR</c> and the
+          extensions of the other two sides.</p>
+        </li>
+        <li>
+          <title><c>foot</c></title>
+          <p><c>foot(P,Q,R)</c> gives intersection of the altitude
+          through <c>P</c> and the line defined by <c>QR</c>.</p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      We can find the radii of several natural circles with
+      <dl>
+        <li>
+          <title><c>circumradius</c></title>
+          <p>This gives the radius of the circumscribing circle.</p>
+        </li>
+        <li>
+          <title><c>inradius</c></title>
+          <p>This gives the radius of the inscribed circle.</p>
+        </li>
+        <li>
+          <title><c>exradius</c></title>
+          <p>This gives the radius of the externally inscribed
+          circle.</p>
+        </li>
+      </dl>
+    </p>
+
+    <p>
+      Finally, there are functions that give circles, which
+      essentially wrap together some of the functions above.
+      <dl>
+        <li>
+          <title><c>circumcircle</c></title>
+          <p>This function returns the circumscribing circle.</p>
+        </li>
+        <li>
+          <title><c>incircle</c></title>
+          <p>This function returns the inscribed circle.</p>
+        </li>
+        <li>
+          <title><c>excircle</c></title>
+          <p>This function returns the externally inscribed circle.</p>
+        </li>
+      </dl>
+    </p>
+  </subsection>
+
+  <subsection>
+    <title>Examples</title>
+
+    <p>
+      These examples are meant to illustrate some of these functions.
+      There are more simple ways to assemble all the
+      elements of the diagram, but we have chosen to demonstrate how
+      different features may be used.
+    </p>
+
+    <figure xml:id="diagram-geom-circumcenter">
+      <caption>The circumscribing circle of a triangle.  </caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-circumcenter">
+          <xi:include href="prefigure/geom-circumcenter.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-circumscribing">
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-circumcenter"/>.  The lines to the
+      circumcenter could be constructed more easily using the
+      endpoints <c>(midpoint(T[0],T[1]), O)</c>, but this rendering
+      illustrates the <c>perp_bisector</c> function.
+      </caption> 
+      <program>
+        <code><xi:include href="prefigure/geom-circumcenter.xml" parse="text"/></code>
+      </program>
+    </listing>
+
+    <figure xml:id="diagram-geom-nine-pt">
+      <caption>The nine point circle of a triangle.</caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-nine-pt">
+          <xi:include href="prefigure/geom-nine-pt.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-nine-pt">
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-nine-pt"/>.
+      </caption> 
+      <program>
+        <code><xi:include href="prefigure/geom-nine-pt.xml" parse="text"/></code>
+      </program>
+    </listing>
+
+    <figure xml:id="diagram-geom-euler">
+      <caption>The Euler line of a triangle.</caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-euler">
+          <xi:include href="prefigure/geom-euler.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-euler">
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-euler"/>.
+      </caption> 
+      <program>
+        <code><xi:include href="prefigure/geom-euler.xml" parse="text"/></code>
+      </program>
+    </listing>
+
+    <figure xml:id="diagram-geom-excircle">
+      <caption>An excircle of a triangle.</caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-excircle">
+          <xi:include href="prefigure/geom-excircle.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-excircle">
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-excircle"/>.
+      </caption> 
+      <program>
+        <code><xi:include href="prefigure/geom-excircle.xml" parse="text"/></code>
+      </program>
+    </listing>
+
+    <figure xml:id="diagram-geom-morley">
+      <caption>Morley's theorem.</caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="prefigure-geom-morley">
+          <xi:include href="prefigure/geom-morley.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-geom-morley">
+      <caption>The PreFigure source for
+      <xref ref="diagram-geom-morley"/>.
+      </caption> 
+      <program>
+        <code><xi:include href="prefigure/geom-morley.xml" parse="text"/></code>
+      </program>
+    </listing>
+  </subsection>
+
+</section>
+

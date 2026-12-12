@@ -26,6 +26,7 @@
   <xi:include href="section-networks.ptx"/>
   <xi:include href="section-paths.ptx"/>
   <xi:include href="section-shapes.ptx"/>
+  <xi:include href="section-geometry.ptx"/>
   <xi:include href="section-data.ptx"/>
   <xi:include href="section-images.ptx"/>
 
