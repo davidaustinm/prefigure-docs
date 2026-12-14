@@ -8,7 +8,7 @@
       <prefigure/> supports the authoring of Euclidean geometry
       diagrams.  Because there are already <tag>line</tag> and
       <tag>circle</tag> elements, the new features described here are
-      functions that return common geometrical constructions, such as
+      functions that return common geometric constructions, such as
       the line through a point parallel to a given line, perpendicular
       bisectors, and circumcenters of triangles.
     </p>
@@ -43,7 +43,7 @@
     </listing>
 
     <p>
-      As we will explain shortly, geometrical objects are represented
+      As we will explain shortly, geometric objects are represented
       in ways that facilitate their use in a <prefigure/> graphical
       element.  For instance, a point is represented as an ordered
       pair, such as <c>P1=(1,2)</c> so that it can be used as the
@@ -334,9 +334,10 @@
         </li>
         <li>
           <title><c>angle_n_bisect</c></title>
-          <p><c>angle_n_sect(P,Q,R,n)</c> gives the <m>n-1</m>
-          <m>n</m>-sectors of
-          <m>\angle QPR</m>.</p>
+          <p><c>angle_n_sect(P,Q,R,n)</c> divides the angle
+          <m>\angle QPR</m> into <m>n</m> equal pieces and returns a
+          list of the <m>n-1</m> lines.  For instance, if <m>n=3</m>,
+          the function returns two angle trisectors.</p>
         </li>
         <li>
           <title><c>ex_angle_bisector</c></title>
