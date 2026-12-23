@@ -20,7 +20,7 @@
   </introduction>
   
   <subsection xml:id="subsec-colors">
-    <title> Colors </title>
+    <title> Colors and palettes</title>
     
     <p>There are several ways to specify a color, the most simple
     being to use its name, such as <attr>stroke="blue"</attr>.
@@ -38,13 +38,121 @@
       </sidebyside>
       <caption> Some color choices </caption>
     </figure>
-    
+
+    <p>
+      By default, named colors, such as <q>red</q> or <q>blue</q> are
+      interpreted as SVG colors and simply passed through to the
+      resulting SVG.  However, <prefigure/> facilitates the choice of
+      several accessible color palettes that are designed for some
+      colorblind readers.
+      To apply a color palette, simply include the attribute
+      <attr>palette</attr> on the <tag>diagram</tag> element.
+      Possible values are
+      <ul>
+        <li>Okabe-Ito</li>
+        <li>Tol</li>
+        <li>IBM</li>
+        <li>grayscale</li>
+        <li>SVG (default)</li>
+      </ul>
+      The value of this attribute is case-insensitive.
+    </p>
+
+    <figure xml:id="diagram-ex-okabe-ito">
+      <caption>
+        A diagram rendered with the Okabe-Ito palette.
+      </caption>
+      <image width="50%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="pf-ex-okabe-ito">
+          <xi:include href="prefigure/ex-okabe-ito.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-ex-okabe-ito">
+      <caption>The PreFigure source for <xref
+      ref="diagram-ex-okabe-ito"/>.</caption>
+      <program>
+	<code><xi:include href="prefigure/ex-okabe-ito.xml" parse="text"/></code>
+      </program>
+    </listing>
+
+    <p>
+      The names of colors in these palettes come from a common subset
+      of seven SVG names. Black and white are included in all
+      palettes, and colors outside this set revert to SVG colors.  As
+      a result, different palettes can be chosen and applied to all
+      diagrams in a project, such as a <pretext/> document, through a
+      publication file, as described in <xref ref="chap-project"/>.
+      For instance, an author may wish to create a version of their
+      book that applies the Okabe-Ito palette to every diagram and
+      then create a separate grayscale version for sending to a
+      printer.  As explained later, both versions can easily be
+      supported with common <prefigure/> source.
+    </p>
+
+    <figure xml:id="fig-color-palettes">
+      <caption>Three color palettes define a set of colors with a
+      common set of names</caption>
+      <sidebyside widths="22% 18% 18% 18% 18%">
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="prefigure-palette-names">
+            <xi:include href="prefigure/palette-names.xml"/>
+          </prefigure>
+        </image>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="prefigure-palette-okabe-ito">
+            <xi:include href="prefigure/palette-okabe-ito.xml"/>
+          </prefigure>
+        </image>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="prefigure-palette-tol">
+            <xi:include href="prefigure/palette-tol.xml"/>
+          </prefigure>
+        </image>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="prefigure-palette-ibm">
+            <xi:include href="prefigure/palette-ibm.xml"/>
+          </prefigure>
+        </image>
+        <image>
+          <prefigure xmlns="https://prefigure.org"
+                     label="prefigure-palette-gray">
+            <xi:include href="prefigure/palette-gray.xml"/>
+          </prefigure>
+        </image>
+      </sidebyside>
+    </figure>
+
+    <p>
+      The site
+      <url href="https://davidmathlogic.com/colorblind">
+        Coloring for Colorblindness
+      </url>
+      is a valuable resource that describes these palettes and
+      provides guidance for choosing pairs of colors that provide high
+      contrast.
+      Of course, the <q>grayscale</q> palette does not provide as much
+      contrast as the others.  For this reason, diagrams authored in
+      the <q>grayscale</q> palette will likely want to combine the
+      choice of color with additional styling, such as a dash pattern
+      or varying thickness.  As explained later in this section, this
+      can be achieved using <xref ref="subsec-styles"
+      text="custom">Styles</xref>.
+    </p>
+
     <p>Color should be used judiciously, and the colors used in a
     single diagram should contrast highly with one another.  If you
-    find that you are using a lot of colors, perhaps the idea you
+    find that you are using a lot of colors, perhaps the ideas you
     are communicating could be better expressed in another way, such
     as a series of linked diagrams.
     </p>
+
   </subsection>
   
   <subsection xml:id="subsec-stroke-attributes">
@@ -275,16 +383,16 @@
     </p>
     
     <figure xml:id="diagram-fill-pattern">
+      <caption>
+        Shapes filled with the
+        <attr>fill-pattern</attr> attribute.
+      </caption>
       <image width="70%">
         <prefigure xmlns="https://prefigure.org"
                    label="pf-fill-pattern">
           <xi:include href="prefigure/fill-patterns.xml"/>
         </prefigure>
       </image>
-      <caption>
-        Shapes filled with the
-        <attr>fill-pattern</attr> attribute.
-      </caption>
     </figure>
 
     <p>By default, a fill pattern does not cover anything that has
@@ -299,6 +407,99 @@
       </program>
       <caption>The PreFigure source for <xref
       ref="diagram-fill-pattern"/>.</caption>
+    </listing>
+  </subsection>
+
+  <subsection xml:id="subsec-styles">
+    <title>Styles</title>
+
+    <p>
+      <prefigure/> allows authors to create <q>styles</q>, which are
+      named combinations of graphical attributes, and apply them to
+      graphical components.  Styles are defined with the
+      <tag>define-style</tag> element and applied with the
+      <attr>apply-styles</attr> attribute.  This is demonstrated in
+      <xref ref="diagram-intro-styles"/>.
+    </p>
+
+    <figure xml:id="diagram-intro-styles">
+      <caption>
+        Two styles are defined and applied.
+      </caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="pf-intro-styles">
+          <xi:include href="prefigure/intro-styles.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-intro-styles">
+      <program>
+	<code><xi:include href="prefigure/intro-styles.xml" parse="text"/></code>
+      </program>
+      <caption>The PreFigure source for <xref
+      ref="diagram-intro-styles"/>.</caption>
+    </listing>
+
+    <p>
+      Here are a few things to note.
+      <ul>
+        <li><p>Every style must have a
+        <attr>name</attr> attribute.</p></li>
+        <li><p>A style definition may include any number of
+        graphical attributes.</p></li>
+        <li><p>A graphical component may apply more than one
+        style.</p></li>
+        <li><p>A graphical component may include additional
+        attributes.  The value of an attribute defined by a style may
+        be overridden by supplying a different value of the
+        attribute.</p></li>
+      </ul>
+    </p>
+
+    <p>
+      <xref ref="chap-project"/> describes how styles can be defined
+      in a publication file and then applied to all diagrams in a
+      project, such as a <pretext/> document.
+    </p>
+
+  </subsection>
+
+  <subsection xml:id="subsec-templates">
+    <title>Templates</title>
+
+    <p>
+      Templates are similar in spirit to styles, except they define a
+      set of attributes that are applied to every instance of a
+      graphical element.  For instance, we may want all the points in
+      a diagram to have a particular set of attributes.  Every
+      graphical component inside a <tag>templates</tag> element
+      defines a set of default attributes that will be applied to each
+      instance of that component.  The default value of an attribute
+      defined through a template can be overridden by defining the
+      attribute on an instance of the component.  This is demonstrated
+      in <xref ref="diagram-intro-templates"/>.
+    </p>
+
+    <figure xml:id="diagram-intro-templates">
+      <caption>
+        A couple of templates are defined.
+      </caption>
+      <image width="60%">
+        <prefigure xmlns="https://prefigure.org"
+                   label="pf-intro-templates">
+          <xi:include href="prefigure/intro-templates.xml"/>
+        </prefigure>
+      </image>
+    </figure>
+
+    <listing xml:id="listing-intro-templates">
+      <program>
+	<code><xi:include href="prefigure/intro-templates.xml" parse="text"/></code>
+      </program>
+      <caption>The PreFigure source for <xref
+      ref="diagram-intro-templates"/>.</caption>
     </listing>
   </subsection>
   

@@ -1,0 +1,18 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(300,300)" margins="5"
+         palette="okabe-ito">
+  <define-style name="dashed" stroke="red"
+                dash="8 8" tactile-dash="18 18"/>
+  <define-style name="thick" thickness="6"/>
+  <coordinates bbox="(0,0,10,10)">
+    <circle center="(3,7)" radius="2"
+            apply-styles="dashed" fill="green"/>
+    <circle center="(7,3)" radius="2" stroke="blue"
+            apply-styles="dashed thick"/>
+  </coordinates>
+</diagram>
+    
+    
+
+    
+    

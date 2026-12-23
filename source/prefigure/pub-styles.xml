@@ -1,0 +1,10 @@
+<prefigure>
+  <define-style name="dashed" stroke="red"
+                dash="8 8" tactile-dash="18 18"/>
+  <define-style name="thick" thickness="6"/>
+</prefigure>
+    
+    
+
+    
+    

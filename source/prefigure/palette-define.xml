@@ -1,0 +1,6 @@
+<prefigure>
+  <palette name="okabe-ito"/>
+  <define-palette name="my-svg" extends="svg">
+    <color name="red" value="#ff3333"/>
+  </define-palette>
+</prefigure>

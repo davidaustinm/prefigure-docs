@@ -1,0 +1,13 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(300,300)" margins="5"
+         palette="okabe-ito">
+  <definition>f(x)=x^2-3</definition>
+  <coordinates bbox="(-4,-4,4,4)">
+    <grid-axes/>
+    <graph function="f" stroke="blue"/>
+    <tangent-line function="f" point="1" stroke="red"/>
+    <point p="(1,f(1))" fill="green"/>
+  </coordinates>
+</diagram>
+    
+    

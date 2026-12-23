@@ -1,0 +1,20 @@
+<diagram xmlns="https://prefigure.org"
+         dimensions="(300,300)" margins="5"
+         palette="okabe-ito">
+  <templates>
+    <point size="10" style="box" fill="blue" stroke="black"/>
+    <line dash="8 8" arrows="2"/>
+  </templates>
+  <coordinates bbox="(0,0,10,10)">
+    <point p="(8,8)"/>
+    <point p="(1,7)"/>
+    <point p="(2,4)" fill="red"/>
+    <line endpoints="((3,4),(7,6))"/>
+    <line endpoints="((1,2),(9,1))" thickness="5"/>
+  </coordinates>
+</diagram>
+    
+    
+
+    
+    
