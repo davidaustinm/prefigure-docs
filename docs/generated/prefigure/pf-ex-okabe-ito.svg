@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="pf-ex-okabe-ito-figure" width="310" height="310" viewBox="0 0 310 310">
+  <defs>
+    <clipPath id="pf-ex-okabe-ito-__clipPath-0">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="pf-ex-okabe-ito-__clipPath-1">
+      <rect x="5.0" y="5.0" width="300.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="pf-ex-okabe-ito-grid-axes">
+    <g id="pf-ex-okabe-ito-grid" stroke="#ccc" stroke-width="1">
+      <line x1="5.0" y1="305.0" x2="5.0" y2="5.0"/>
+      <line x1="42.5" y1="305.0" x2="42.5" y2="5.0"/>
+      <line x1="80.0" y1="305.0" x2="80.0" y2="5.0"/>
+      <line x1="117.5" y1="305.0" x2="117.5" y2="5.0"/>
+      <line x1="155.0" y1="305.0" x2="155.0" y2="5.0"/>
+      <line x1="192.5" y1="305.0" x2="192.5" y2="5.0"/>
+      <line x1="230.0" y1="305.0" x2="230.0" y2="5.0"/>
+      <line x1="267.5" y1="305.0" x2="267.5" y2="5.0"/>
+      <line x1="305.0" y1="305.0" x2="305.0" y2="5.0"/>
+      <line x1="5.0" y1="305.0" x2="305.0" y2="305.0"/>
+      <line x1="5.0" y1="267.5" x2="305.0" y2="267.5"/>
+      <line x1="5.0" y1="230.0" x2="305.0" y2="230.0"/>
+      <line x1="5.0" y1="192.5" x2="305.0" y2="192.5"/>
+      <line x1="5.0" y1="155.0" x2="305.0" y2="155.0"/>
+      <line x1="5.0" y1="117.5" x2="305.0" y2="117.5"/>
+      <line x1="5.0" y1="80.0" x2="305.0" y2="80.0"/>
+      <line x1="5.0" y1="42.5" x2="305.0" y2="42.5"/>
+      <line x1="5.0" y1="5.0" x2="305.0" y2="5.0"/>
+    </g>
+    <g id="pf-ex-okabe-ito-axes" stroke="black" stroke-width="2">
+      <line id="pf-ex-okabe-ito-__line-18" x1="5.0" y1="155.0" x2="305.0" y2="155.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="pf-ex-okabe-ito-__line-19" x1="80.0" y1="158.0" x2="80.0" y2="152.0"/>
+        <line id="pf-ex-okabe-ito-__line-20" x1="230.0" y1="158.0" x2="230.0" y2="152.0"/>
+      </g>
+      <line id="pf-ex-okabe-ito-__line-21" x1="155.0" y1="305.0" x2="155.0" y2="5.0" stroke="black" stroke-width="2"/>
+      <g>
+        <line id="pf-ex-okabe-ito-__line-22" x1="152.0" y1="230.0" x2="158.0" y2="230.0"/>
+        <line id="pf-ex-okabe-ito-__line-23" x1="152.0" y1="80.0" x2="158.0" y2="80.0"/>
+      </g>
+    </g>
+    <g id="pf-ex-okabe-ito-__label-0" transform="translate(80.0,166.0) translate(-7.5,-0.0)">
+      <g id="pf-ex-okabe-ito-__g-0">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ex-okabe-ito-MJX-2-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ex-okabe-ito-MJX-2-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#pf-ex-okabe-ito-MJX-2-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#pf-ex-okabe-ito-MJX-2-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ex-okabe-ito-__label-1" transform="translate(230.0,166.0) translate(-4.5,-0.0)">
+      <g id="pf-ex-okabe-ito-__g-1">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ex-okabe-ito-MJX-3-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#pf-ex-okabe-ito-MJX-3-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ex-okabe-ito-__label-2" transform="translate(144.0,230.0) translate(-15.1,-6.0)">
+      <g id="pf-ex-okabe-ito-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ex-okabe-ito-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="pf-ex-okabe-ito-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#pf-ex-okabe-ito-MJX-4-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#pf-ex-okabe-ito-MJX-4-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="pf-ex-okabe-ito-__label-3" transform="translate(144.0,80.0) translate(-9.0,-6.0)">
+      <g id="pf-ex-okabe-ito-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="pf-ex-okabe-ito-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#pf-ex-okabe-ito-MJX-5-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <path id="pf-ex-okabe-ito-__path-0" stroke="#0072B2" stroke-width="2" fill="none" d="M 9.8 -295.0 L 11.0 -285.5 L 14.0 -262.7 L 17.0 -240.3 L 20.0 -218.5 L 23.0 -197.1 L 26.0 -176.3 L 29.0 -155.9 L 32.0 -135.9 L 35.0 -116.5 L 38.0 -97.5 L 41.0 -79.1 L 44.0 -61.1 L 47.0 -43.5 L 50.0 -26.5 L 53.0 -9.9 L 56.0 6.1 L 59.0 21.7 L 62.0 36.9 L 65.0 51.5 L 68.0 65.7 L 71.0 79.3 L 74.0 92.5 L 77.0 105.3 L 80.0 117.5 L 83.0 129.3 L 86.0 140.5 L 89.0 151.3 L 92.0 161.7 L 95.0 171.5 L 98.0 180.9 L 101.0 189.7 L 104.0 198.1 L 107.0 206.1 L 110.0 213.5 L 113.0 220.5 L 116.0 226.9 L 119.0 232.9 L 122.0 238.5 L 125.0 243.5 L 128.0 248.1 L 131.0 252.1 L 134.0 255.7 L 137.0 258.9 L 140.0 261.5 L 143.0 263.7 L 146.0 265.3 L 149.0 266.5 L 152.0 267.3 L 155.0 267.5 L 158.0 267.3 L 161.0 266.5 L 164.0 265.3 L 167.0 263.7 L 170.0 261.5 L 173.0 258.9 L 176.0 255.7 L 179.0 252.1 L 182.0 248.1 L 185.0 243.5 L 188.0 238.5 L 191.0 232.9 L 194.0 226.9 L 197.0 220.5 L 200.0 213.5 L 203.0 206.1 L 206.0 198.1 L 209.0 189.7 L 212.0 180.9 L 215.0 171.5 L 218.0 161.7 L 221.0 151.3 L 224.0 140.5 L 227.0 129.3 L 230.0 117.5 L 233.0 105.3 L 236.0 92.5 L 239.0 79.3 L 242.0 65.7 L 245.0 51.5 L 248.0 36.9 L 251.0 21.7 L 254.0 6.1 L 257.0 -9.9 L 260.0 -26.5 L 263.0 -43.5 L 266.0 -61.1 L 269.0 -79.1 L 272.0 -97.5 L 275.0 -116.5 L 278.0 -135.9 L 281.0 -155.9 L 284.0 -176.3 L 287.0 -197.1 L 290.0 -218.5 L 293.0 -240.3 L 296.0 -262.7 L 299.0 -285.5" clip-path="url(#pf-ex-okabe-ito-__clipPath-1)"/>
+  <line id="pf-ex-okabe-ito-__line-24" x1="155.0" y1="305.0" x2="305.0" y2="5.0" stroke="#D55E00" stroke-width="2" fill="none" clip-path="url(#pf-ex-okabe-ito-__clipPath-1)"/>
+  <circle id="pf-ex-okabe-ito-__circle-0" cx="192.5" cy="230.0" r="4" stroke="black" stroke-width="2" fill="#009E73"/>
+</svg>

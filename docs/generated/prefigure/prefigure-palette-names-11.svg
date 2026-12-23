@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="prefigure-palette-names-figure" width="85.0" height="310.0" viewBox="0 0 85.0 310.0">
+  <defs>
+    <clipPath id="prefigure-palette-names-__clipPath-0">
+      <rect x="5.0" y="5.0" width="75.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="prefigure-palette-names-__clipPath-1">
+      <rect x="5.0" y="5.0" width="75.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="prefigure-palette-names-__group-0">
+    <g id="prefigure-palette-names-__label-0-k_0" transform="translate(35.0,65.0) translate(-15.3,-5.4)">
+      <g id="prefigure-palette-names-__g-0">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">blue</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-1-k_1" transform="translate(35.0,102.5) translate(-11.7,-5.4)">
+      <g id="prefigure-palette-names-__g-1">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">red</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-2-k_2" transform="translate(35.0,140.0) translate(-20.5,-5.6)">
+      <g id="prefigure-palette-names-__g-2">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="7.8">green</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-3-k_3" transform="translate(35.0,177.5) translate(-24.9,-5.6)">
+      <g id="prefigure-palette-names-__g-3">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="7.8">orange</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-4-k_4" transform="translate(35.0,215.0) translate(-22.9,-7.0)">
+      <g id="prefigure-palette-names-__g-4">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">purple</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-5-k_5" transform="translate(35.0,252.5) translate(-22.7,-7.0)">
+      <g id="prefigure-palette-names-__g-5">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">yellow</text>
+      </g>
+    </g>
+    <g id="prefigure-palette-names-__label-6-k_6" transform="translate(35.0,290.0) translate(-27.1,-7.0)">
+      <g id="prefigure-palette-names-__g-6">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">skyblue</text>
+      </g>
+    </g>
+  </g>
+</svg>

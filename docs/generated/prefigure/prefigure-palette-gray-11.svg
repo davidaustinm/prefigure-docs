@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="prefigure-palette-gray-figure" width="70.0" height="310.0" viewBox="0 0 70.0 310.0">
+  <defs>
+    <clipPath id="prefigure-palette-gray-__clipPath-0">
+      <rect x="5.0" y="5.0" width="60.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="prefigure-palette-gray-__clipPath-1">
+      <rect x="5.0" y="5.0" width="60.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <g id="prefigure-palette-gray-__group-0">
+    <path id="prefigure-palette-gray-__path-0-k_0" d="M 20.0 80.0 L 50.0 80.0 L 50.0 50.0 L 20.0 50.0 Z" stroke="none" stroke-width="2" fill="#333"/>
+    <g id="prefigure-palette-gray-__label-0-k_0" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-0">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-1-k_1" d="M 20.0 117.5 L 50.0 117.5 L 50.0 87.5 L 20.0 87.5 Z" stroke="none" stroke-width="2" fill="#777"/>
+    <g id="prefigure-palette-gray-__label-1-k_1" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-1">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-2-k_2" d="M 20.0 155.0 L 50.0 155.0 L 50.0 125.0 L 20.0 125.0 Z" stroke="none" stroke-width="2" fill="#aaa"/>
+    <g id="prefigure-palette-gray-__label-2-k_2" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-2">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-3-k_3" d="M 20.0 192.5 L 50.0 192.5 L 50.0 162.5 L 20.0 162.5 Z" stroke="none" stroke-width="2" fill="#555"/>
+    <g id="prefigure-palette-gray-__label-3-k_3" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-3">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-4-k_4" d="M 20.0 230.0 L 50.0 230.0 L 50.0 200.0 L 20.0 200.0 Z" stroke="none" stroke-width="2" fill="#444"/>
+    <g id="prefigure-palette-gray-__label-4-k_4" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-4">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-5-k_5" d="M 20.0 267.5 L 50.0 267.5 L 50.0 237.5 L 20.0 237.5 Z" stroke="none" stroke-width="2" fill="#bbb"/>
+    <g id="prefigure-palette-gray-__label-5-k_5" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-5">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+    <path id="prefigure-palette-gray-__path-6-k_6" d="M 20.0 305.0 L 50.0 305.0 L 50.0 275.0 L 20.0 275.0 Z" stroke="none" stroke-width="2" fill="#999"/>
+    <g id="prefigure-palette-gray-__label-6-k_6" transform="translate(35.0,23.8) translate(-33.4,-7.0)">
+      <g id="prefigure-palette-gray-__g-6">
+        <text font-family="sans-serif" font-size="14" font-weight="bold" x="0.0" y="10.6">grayscale</text>
+      </g>
+    </g>
+  </g>
+</svg>
